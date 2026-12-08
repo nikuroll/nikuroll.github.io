@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="case.css">
+    <title>Naguruzo Mondo</title>
+</head>
+<body>
+    <main id="canvas" class="package">
+        <div class="package-label">
+            <svg viewBox="0 0 52 46" aria-hidden="true">
+                <path d="M26 15c-8-7-19-4-19 7 0 11 13 22 19 23 6-1 19-12 19-23 0-11-11-14-19-7Z" fill="#df4d69"/>
+                <path d="M26 8c-6-6-11-5-13-4l5 6-5 2c6 4 11 2 13-1 2 3 7 5 13 1l-5-2 5-6c-2-1-7-2-13 4Z" fill="#54875e"/>
+                <path d="m16 22 2 3m15-5-2 3m-9 10 1 3m12-8-2 3" fill="none" stroke="#ffe2aa" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <span>フルーツ餅</span>
+        </div>
+        <div class="tray">
+            <div class="puzzle-board">
+                <img id="puzzle-image" src="images/question.svg" alt="なぞなぞです。ずんだ餅、何個食べたい？ ①10個　②100個　③1000個　④10000個。考えたければ一時停止を。" draggable="false">
+                <img id="zundamon" src="images/image.png" alt="ずんだもん" width="1049" height="1600" draggable="false">
+                <div id="mochi-grid" role="group" aria-label="フルーツ餅"></div>
+            </div>
+        </div>
+    </main>
+    <div id="answer-area">
+        <div id="canvas-container">
+            <div id="result-buttons" hidden>
+                <button type="button" id="share-result">Xで共有</button>
+                <button type="button" id="open-all">全部開ける</button>
+            </div>
+            <details id="explanation-message" hidden>
+                <summary>解説</summary>
+                <p>答えは「③1000個」です。だって「せんだい！」だからね。</p>
+            </details>
+        </div>
+        <div class="quiz-container" id="answer-choices" role="group" aria-label="解答">
+            <button type="button" class="quiz-button" value="10" aria-label="選択肢①">①</button>
+            <button type="button" class="quiz-button" value="100" aria-label="選択肢②">②</button>
+            <button type="button" class="quiz-button" value="1000" aria-label="選択肢③">③</button>
+            <button type="button" class="quiz-button" value="10000" aria-label="選択肢④">④</button>
+        </div>
+    </div>
+    <footer class="back-to-top-footer"><a href="../index.html" class="back-to-top-link">一覧に戻る</a></footer>
+    <script src="../message-dialog.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

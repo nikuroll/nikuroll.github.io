@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 1200">
+  <title>なぞなぞです　ずんだ餅、何個食べたい？　①10個　②100個　③1000個　④10000個　考えたければ一時停止を</title>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="1.6" fill="#b6d288"/>
+    </pattern>
+    <style>
+      text { font-family: "07LogoTypeGothic7", "Yu Gothic", Meiryo, sans-serif; font-weight: 900; }
+      .caption { paint-order: stroke; stroke: #18231a; stroke-width: 11; stroke-linejoin: round; }
+      .choice-number { font-family: Arial, sans-serif; font-weight: 700; }
+    </style>
+  </defs>
+
+  <g id="background">
+    <path fill="#e8f3d5" d="M0 0h720v1200H0z"/>
+    <path fill="url(#dots)" d="M0 0h720v1200H0z"/>
+    <path fill="#c8e3a2" d="m0 1120 720-257v337H0z"/>
+    <path fill="#86b65b" d="m0 1172 720-160v188H0z"/>
+    <path fill="none" stroke="#fff9" stroke-width="3" d="m0 1140 720-256M0 1154l720-256"/>
+  </g>
+
+  <g id="question" text-anchor="middle">
+    <rect x="160" y="63" width="400" height="112" rx="18" fill="#18231a" transform="translate(0 7)"/>
+    <rect x="160" y="63" width="400" height="112" rx="18" fill="#ffe474" stroke="#18231a" stroke-width="5"/>
+    <text x="360" y="143" fill="#18231a" font-size="56" letter-spacing="2">なぞなぞです</text>
+
+    <path fill="#fbfff3" stroke="#293d27" stroke-width="5" d="M66 217h588a22 22 0 0 1 22 22v193a22 22 0 0 1-22 22H66a22 22 0 0 1-22-22V239a22 22 0 0 1 22-22Z"/>
+    <text class="caption" x="360" y="319" fill="#c6f18d" font-size="75">ずんだ餅、</text>
+    <text class="caption" x="360" y="410" fill="#fff" font-size="70">何個食べたい？</text>
+  </g>
+
+  <g id="choices" fill="#18231a">
+    <g fill="#fffdf1" stroke="#334a2d" stroke-width="4.5">
+      <rect x="62" y="530" width="330" height="110" rx="20"/>
+      <rect x="62" y="666" width="330" height="110" rx="20"/>
+      <rect x="62" y="802" width="330" height="110" rx="20"/>
+      <rect x="62" y="938" width="330" height="110" rx="20"/>
+    </g>
+    <g fill="#d6ebac" stroke="#334a2d" stroke-width="4.5">
+      <circle cx="121" cy="585" r="31"/>
+      <circle cx="121" cy="721" r="31"/>
+      <circle cx="121" cy="857" r="31"/>
+      <circle cx="121" cy="993" r="31"/>
+    </g>
+    <g class="choice-number" text-anchor="middle" font-size="40">
+      <text x="121" y="599">1</text>
+      <text x="121" y="735">2</text>
+      <text x="121" y="871">3</text>
+      <text x="121" y="1007">4</text>
+    </g>
+    <g font-size="48">
+      <text x="166" y="603">10個</text>
+      <text x="166" y="739">100個</text>
+      <text x="166" y="875">1000個</text>
+      <text x="166" y="1011">10000個</text>
+    </g>
+  </g>
+  <text id="pause-caption" class="caption" x="360" y="1160" text-anchor="middle" fill="#fff" font-size="38" style="stroke-width:7">考えたければ一時停止を</text>
+</svg>
