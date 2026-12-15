@@ -1,0 +1,45 @@
+#canvas { width:min(100vw,100vh,800px); aspect-ratio:1; background:#fff; visibility:hidden; }
+#canvas.ready { visibility:visible; }
+#diagram { display:block; width:100%; height:100%; }
+#panels { position:absolute; inset:0; display:grid; grid-template:repeat(5,1fr)/repeat(5,1fr); }
+.panel { background:none; border:0; padding:0; margin:0; border-radius:0; cursor:pointer; touch-action:manipulation; transition:none; }
+.panel:hover { background:none; transform:none; }
+.panel img { width:100%; height:100%; display:block; pointer-events:none; user-select:none; }
+.panel:active { filter:brightness(.75); }
+.panel:focus-visible { outline:3px solid #007bff; outline-offset:-4px; }
+.panel.open { visibility:hidden; }
+#answer-area { display:flex; align-items:center; flex-direction:column; }
+.quiz-container { max-width:calc(100vw - 60px); }
+[hidden] { display:none !important; }
+
+#diagram{background:#fffdf7;color:#201e1a;font: 26px "07YsashisaGothicTegaki",sans-serif}
+#diagram text{text-anchor:middle}
+#diagram path{transition:opacity .55s,stroke .4s}
+#diagram .out{opacity:0}
+#diagram .year{fill:#ab352b;font-size:17px;letter-spacing:1px}
+#diagram .num{font-size:27px}
+#diagram .letter{font-size:33px}
+#diagram .ink{stroke:currentColor;fill:none;stroke-width:5.7;stroke-linejoin:round;stroke-linecap:round}
+.panel.fallback{background:#ffe255;color:#222;font-size:24px;border:1px solid white}
+@media(prefers-reduced-motion:reduce){#diagram path{transition:none}}
+
+#finale{background:#101728;color:white;width:100vw;height:100dvh;max-width:none;max-height:none;border:none;padding:0;overflow:clip}
+#finale[open]{display:grid;place-items:center}
+.show{position:relative;width:min(100vw,91dvh);aspect-ratio:1;container-type:inline-size;isolation:isolate}
+.show img{position:absolute;width:96%;top:7%;left:2%;transform-origin:50% 39%}
+.show img:nth-of-type(1){animation: peek 1.15s both}
+.show img:nth-of-type(2){animation: wink .72s 1.16s both}
+.show img:nth-of-type(3){animation: grin 1.85s 1.88s both}
+@keyframes peek{0%,18%{transform:translate(-60%,80%) scale(.2);opacity:0}33%,86%{transform:translate(-19%,35%) scale(.68);opacity:1}100%{opacity:0;transform:translate(-40%,60%) scale(.3)}}
+@keyframes wink{0%,100%{opacity:0;transform:translate(65%,28%)}10%,88%{opacity:1;transform:translate(26%,21%) scale(1.4)}}
+@keyframes grin{0%{opacity:0;transform:scale(2)}5%,20%{opacity:1;transform:translate(-12%,15%) scale(2.4)}39%{transform:translateY(15%) scale(4.7);opacity:1}44%,55%{transform:scale(.03);opacity:0}76%{transform:scale(1.08);opacity:1}90%{transform:scale(.96)}100%{transform:scale(1)}}
+.sun{position:absolute;inset:-150%;background:radial-gradient(circle,#fff7ac 1%,transparent 18%),repeating-conic-gradient(#2664ac 0deg 7deg,#214583 7deg 15deg);animation:light .22s 2.94s both}
+@keyframes light{from{opacity:0}to{opacity:1}}
+.show strong{position:absolute;top:61%;width:100%;text-align:center;font:italic 1000 17cqw/.89 Arial,sans-serif;letter-spacing:-.045em;transform:rotate(-6deg);color:#fff;paint-order:stroke fill;-webkit-text-stroke:1.6cqw #101728;text-shadow:0 1.4cqw #101728,0 2.2cqw #fe5847;animation:seal .5s 3.12s both}
+.show strong::first-line{color:#ffda32}
+@keyframes seal{0%{opacity:0;transform:rotate(-16deg) scale(3)}50%{opacity:1;transform:rotate(-6deg) scale(.88)}78%{transform:rotate(-6deg) scale(1.06)}}
+#next{position:absolute;bottom:3%;right:4%;border:1px solid white;background:#121b35e6;color:white;border-radius:24px;padding:10px 18px}
+.done .show>*{animation:none!important}
+.done img:not(:last-of-type){display:none}
+
+#diagram .word{font: 39px "07YsashisaGothicTegaki",sans-serif;letter-spacing:-1px}
