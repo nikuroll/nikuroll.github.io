@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="case.css">
+    <title>Naguruzo Mondo</title>
+</head>
+<body>
+    <div id="canvas">
+        <img id="diagram" src="images/question.png" width="1800" height="1800" alt="スーパーなぐるぞの歳末大感謝祭" draggable="false">
+        <div id="panels"></div>
+    </div>
+    <div id="answer-area">
+        <div id="canvas-container">
+            <p id="result-extra" hidden>今年もたくさんのパネルを開けてくださり、ありがとうございました！<br>
+                毎週楽しみにしてくださった方、SNSで結果をシェアしてくださった方、温かいコメントをくださった方、皆様のおかげでNaguruzoMondoはCASE66を迎えることができました。<br>
+                これが2026年最後の問題です。来年もどうぞよろしくお願いいたします。よいお年を！</p>
+        </div>
+        <div class="quiz-container">
+            <div id="remainingAttempts" class="quiz-info">残り解答回数: 3</div>
+            <input type="text" id="answerInput" class="quiz-input" placeholder="解答を入力" aria-label="解答">
+            <button id="submitAnswer" class="quiz-button">決定</button>
+        </div>
+    </div>
+    <footer class="back-to-top-footer"><a href="../index.html" class="back-to-top-link">一覧に戻る</a></footer>
+    <script src="../message-dialog.js"></script>
+    <script src="ui.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
